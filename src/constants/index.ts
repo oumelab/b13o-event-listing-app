@@ -17,6 +17,7 @@ export const EVENTS: Event[] = [
     location: "東京",
     description:
       "コミュニティの活動を祝う年次カンファレンス。\n1年を総括するイベントです！",
+    imageUrl: "/src/assets/community-conf.jpg",
     attendees: 42,
     capacity: 100,
   },
@@ -26,6 +27,7 @@ export const EVENTS: Event[] = [
     date: "2024年11月21日19:00",
     location: "オンライン",
     description: "UI/UXデザインのテクニックを学ぶ",
+    imageUrl: "/src/assets/ui-ux-workshop.jpg",
     attendees: 15,
   },
   {
@@ -34,6 +36,7 @@ export const EVENTS: Event[] = [
     date: "2024年11月28日16:00",
     location: "オンライン",
     description: "Reactの基礎から応用まで学ぶ",
+    imageUrl: "/src/assets/react-event.jpg",
     attendees: 5,
     capacity: 5,
   },
