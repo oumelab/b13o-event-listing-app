@@ -4,8 +4,6 @@ import Card from "../components/Card";
 import DEFAULT_IMG from "../assets/default.jpg";
 import { CalendarDays, MapPin, Users } from "lucide-react";
 
-console.log("url", import.meta.env.BASE_URL);
-
 const EventDetail = () => {
   const { id } = useParams();
   const event = events.find((e) => e.id === id);
