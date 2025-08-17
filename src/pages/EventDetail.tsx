@@ -1,8 +1,10 @@
 import { useParams, Link } from "react-router";
 import { EVENTS as events } from "../constants";
 import Card from "../components/Card";
-import REACT_EVENT from "../assets/react-event.jpg";
+import DEFAULT_IMG from "../assets/default.jpg";
 import { CalendarDays, MapPin, Users } from "lucide-react";
+
+console.log("url", import.meta.env.BASE_URL);
 
 const EventDetail = () => {
   const { id } = useParams();
@@ -24,7 +26,7 @@ const EventDetail = () => {
         <p className="whitespace-pre-wrap">{event.description}</p>
         <p className="rounded-lg aspect-[3 / 4] w-full h-auto">
         <img
-          src={event.imageUrl || REACT_EVENT}
+          src={event.imageUrl || DEFAULT_IMG}
           alt={event.title}
           className="object-cover w-full h-full rounded-lg"
         />
