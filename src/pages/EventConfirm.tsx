@@ -36,7 +36,7 @@ const EventConfirm = () => {
         </ul>
 
         <Link to="/" className="block">
-          <button className="py-4 px-8 bg-sky-600 hover:opacity-80 text-white rounded-xl">
+          <button className="w-full md:w-fit py-4 px-8 bg-sky-600 hover:opacity-80 text-white rounded-xl">
             トップページに戻る
           </button>
         </Link>

@@ -10,16 +10,16 @@ const Layout = () => {
     <>
       <div className="container mx-auto py-16 space-y-8 min-h-screen">
         {/* Header */}
-        <header className="text-center space-y-4">
-          <div className="flex items-center justify-center space-x-4">
-            <span className="inline-flex items-center justify-center bg-black h-20 w-20 rounded-full">
+        <header className="max-w-3xl px-5 lg:px-1 mx-auto text-center space-y-4">
+          <div className="w-fit mx-auto flex items-baseline justify-center gap-4">
+            <span className="grid place-content-center bg-black size-20 rounded-full">
               <CalendarDays size={40} className="text-sky-300" />
             </span>
-            <h1 className="text-5xl font-bold mb-4 text-gray-800 dark:text-gray-100">
+            <h1 className="flex-1 text-5xl font-bold mb-4 text-gray-800 dark:text-gray-100">
               React イベントカレンダー
             </h1>
           </div>
-          <p className="text-base text-gray-700">
+          <p className="text-left w-fit mx-auto md:text-center text-base text-gray-700">
             定期的に開催されるイベントをチェックして、学習と交流を加速させましょう。
             <br />
             最新情報を受け取りたい場合は、ぜひフォローしてください。

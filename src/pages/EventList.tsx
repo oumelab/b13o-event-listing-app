@@ -5,7 +5,7 @@ import Card from "../components/Card";
 
 const EventList = () => {
   return (
-    <section className="space-y-6 max-w-3xl mx-auto">
+    <section className="space-y-6 max-w-3xl px-5 lg:px-1 mx-auto">
       {events.map((event: Event) => (
         <Card key={event.id} hoverShadow>
           <Link to={`/events/${event.id}`} className="space-y-12">

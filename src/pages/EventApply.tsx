@@ -29,9 +29,9 @@ const EventApply = () => {
   <div className="max-w-3xl px-5 lg:px-1 mx-auto">
       <Card>
         <Link to="/">
-          <p className="text-sky-700 underline text-lg"> {">"} イベント一覧</p>
+          <p className="text-sky-700 underline text-lg inline"> {">"} イベント一覧</p>
         </Link>
-        <h2 className="text-4xl font-bold mb-4 text-gray-800">
+        <h2 className="text-4xl font-bold my-4 text-gray-800">
           イベントに申し込む
         </h2>
 
@@ -40,14 +40,14 @@ const EventApply = () => {
             <label className="block mb-2" htmlFor="email">
               参加者のメールアドレス：
             </label>
-            <div className="flex gap-2">
+            <div className="flex flex-col md:flex-row gap-2">
               <input
                 type="email"
                 id="email"
                 required
-                className="border border-gray-300 rounded-xl p-2 w-full"
+                className="border border-gray-300 rounded-xl px-2 py-4 w-full"
               />
-              <button className="py-4 w-1/3 bg-sky-600 hover:opacity-80 text-white rounded-xl">
+              <button className="py-4 w-full md:w-1/3 bg-sky-600 hover:opacity-80 text-white rounded-xl">
                 申し込みを確定する
               </button>
             </div>
