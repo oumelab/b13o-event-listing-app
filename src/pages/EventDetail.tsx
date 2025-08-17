@@ -22,12 +22,14 @@ const EventDetail = () => {
       <Card>
         <h2 className="text-4xl font-bold mb-4 text-gray-800">{event.title}</h2>
         <p className="whitespace-pre-wrap">{event.description}</p>
+        <p className="rounded-lg aspect-[3 / 4] w-full h-auto">
         <img
           src={REACT_EVENT
           }
           alt={event.title}
-          className="rounded-t-lg w-[660px] h-[440px]"
+          className="object-cover w-full h-full rounded-lg"
         />
+        </p>
       </Card>
       <div className="">
         <Card>
