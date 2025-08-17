@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @layer base {
   * {
     @apply box-border;
   }
 }
-
-@custom-variant dark (&:where(.dark, .dark *));
